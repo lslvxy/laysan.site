@@ -6,7 +6,7 @@ favicon = "favicon.png"
 
 [footer]
 since = 2013
-customText = ""
+customText = '<a href="/privacy/">隐私政策</a> · <a href="/about/#contact">联系站长</a>'
 
 [dateFormat]
 published = "2006-01-02"
