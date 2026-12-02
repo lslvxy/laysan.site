@@ -5,7 +5,6 @@ comments: on
 categories:  [Shell]
 tags: [Shell,ZSH,Sheldon,Starship,Atuin,Zoxide,Mise]
 id: 202604161230
-no_image: https://cdn.jsdelivr.net/gh/lslvxy/imgs@main/pics/20230406161428.jpg
 description: "在 macOS 和 Linux 上用 Sheldon、Starship、Atuin、Zoxide 和 Mise 替换 Oh My Zsh，配置插件、提示符、历史搜索、目录跳转和运行时版本。"
 ---
 

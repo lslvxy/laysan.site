@@ -5,7 +5,6 @@ comments: on
 categories: [PVE]
 tags: [PVE, UPS, NUT, Prometheus, Grafana, Alloy]
 id: 202612020047
-no_image: https://cdn.jsdelivr.net/gh/lslvxy/imgs@main/pics/20230406161428.jpg
 description: "记录 APC Back-UPS 从 apcupsd 迁移到 NUT、停电 5 分钟关机、用 nut_exporter 采集 UPS 指标，以及通过 Grafana Alloy 把 PVE 9 指标写入 Prometheus 的配置和验证过程。"
 ---
 

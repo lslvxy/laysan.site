@@ -5,7 +5,6 @@ comments: on
 categories:  [Other]
 tags: [Interview ,面试 , 总结]
 id: 201803171230
-no_image: https://source.unsplash.com/random/800x600
 description: "复盘 2018 年前端求职中的面试准备、工作经历和技术深度，整理闭包、CSS、React、Vue 与 Redux 等题目及后续学习计划。"
 ---
 

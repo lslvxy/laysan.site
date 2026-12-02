@@ -5,7 +5,6 @@ comments: on
 categories:  [PVE]
 tags: [PVE,AIO,ALL In One ]
 id: 202611181230
-no_image: https://cdn.jsdelivr.net/gh/lslvxy/imgs@main/pics/20230406161428.jpg
 description: "PVE 虚拟磁盘扩到 32 GiB 后，OpenWrt 根目录仍只有约 100 MiB。记录备份、离线扩展 MBR 分区与 ext4，以及重启后 31.6 GiB 的实测结果。"
 ---
 

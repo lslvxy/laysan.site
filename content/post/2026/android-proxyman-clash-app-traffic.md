@@ -5,7 +5,6 @@ comments: on
 categories: [Android]
 tags: [Android, macOS, Proxyman, Clash, Mihomo]
 id: 202611201606
-no_image: https://cdn.jsdelivr.net/gh/lslvxy/imgs@main/pics/20230406161428.jpg
 description: "在 Android 上用 Clash（Mihomo）的分应用 VPN 将单个 App 的流量转发到 Mac 上的 Proxyman，采集域名白名单，并在自家调试包中查看 HTTPS 请求和响应。"
 ---
 

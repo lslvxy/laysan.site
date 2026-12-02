@@ -5,7 +5,6 @@ comments: on
 categories:  [Web]
 tags: [前端 ,性能 , 优化]
 id: 2018004041230
-no_image: https://source.unsplash.com/random/800x600
 description: "这份 2018 年前端性能清单从指标、目标和性能预算出发，贯穿构建、资源加载、缓存和监控，帮助定位页面响应慢的环节。"
 ---
 

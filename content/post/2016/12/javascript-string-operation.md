@@ -5,7 +5,6 @@ comments: on
 categories:  [Web]
 tags: [JavaScript,String,字符串]
 id: 201612201330
-no_image: https://source.unsplash.com/random/800x600
 description: "通过例子对比 JavaScript 的 substring、slice 和 split，整理字符串查找、替换、模板字符串、反转和转数组的常用写法。"
 ---
 

@@ -5,7 +5,6 @@ comments: on
 categories:  [Web]
 tags: [Web,npm,npmjs]
 id: 201611210930
-no_image: https://source.unsplash.com/random/800x600
 description: "整理 npm 的命令帮助与自动补全、全局安装权限、初始化默认值、依赖锁定、过期检查和本地模块开发等十项操作。"
 ---
 

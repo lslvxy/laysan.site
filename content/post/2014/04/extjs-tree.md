@@ -147,18 +147,15 @@ title:  'TreeGrid（多列树示例）',
 	    }],
 	    root: {
 		name: '树根',
-		no_image: https://source.unsplash.com/random/800x600
-description: '树根的描述',
+		description: '树根的描述',
 		expanded: true,
 		children: [{
 		    name: '节点一',
-		    no_image: https://source.unsplash.com/random/800x600
-description: '节点一的描述',
+		    description: '节点一的描述',
 		    leaf: true
 		}, {
 		    name: '节点二',
-		    no_image: https://source.unsplash.com/random/800x600
-description: '节点二的描述',
+		    description: '节点二的描述',
 		    leaf: true
 		}]
 	    }

@@ -5,7 +5,6 @@ comments: on
 categories:  [Other]
 tags: [杂谈,程序员]
 id: 201611220930
-no_image: https://source.unsplash.com/random/800x600
 description: "从主动搜索、保持学习心态、读懂错误信息和选对工具等方面，总结十个能在日常开发中练习的习惯。"
 ---
 

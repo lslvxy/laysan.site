@@ -5,7 +5,6 @@ comments: on
 categories: [PVE]
 tags: [PVE, OpenWrt, Tailscale, Cloudflare Tunnel, DNS, IPv6]
 id: 202611232356
-no_image: https://cdn.jsdelivr.net/gh/lslvxy/imgs@main/pics/20230406161428.jpg
 description: "记录 PVE 家庭组网的双网卡单默认路由、Tailscale 和 Cloudflare Tunnel，以及定位 TP-Link 静态域名映射的 EDNS 和 AAAA 异常、清理 OpenWrt 临时规则的过程。"
 ---
 

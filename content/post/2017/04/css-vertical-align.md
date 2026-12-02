@@ -5,7 +5,6 @@ comments: on
 categories:  [Web]
 tags: [JavaScript, CSS, 布局]
 id: 201704052130
-no_image: https://source.unsplash.com/random/800x600
 description: "按不同 CSS 布局上下文整理水平和垂直居中的方法，涵盖文本、盒模型、绝对定位、浮动以及 BFC 和 IFC 中的示例。"
 ---
 

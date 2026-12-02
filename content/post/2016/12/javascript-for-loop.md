@@ -5,7 +5,6 @@ comments: on
 categories:  [Web]
 tags: [JavaScript,For]
 id: 201612121330
-no_image: https://source.unsplash.com/random/800x600
 description: "比较普通 for、for…in、forEach 和 for…of 的遍历目标、控制方式和适用场景，说明用 for…in 遍历数组时会遇到的问题。"
 ---
 
