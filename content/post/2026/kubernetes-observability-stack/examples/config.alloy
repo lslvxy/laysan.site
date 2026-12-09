@@ -1,0 +1,99 @@
+discovery.kubernetes "demo_pods" {
+  role = "pod"
+
+  namespaces {
+    names = ["telemetry-demo"]
+  }
+
+  selectors {
+    role  = "pod"
+    label = "app=spring-demo"
+  }
+}
+
+discovery.relabel "logs" {
+  targets = discovery.kubernetes.demo_pods.targets
+
+  rule {
+    source_labels = ["__meta_kubernetes_namespace"]
+    target_label  = "namespace"
+  }
+  rule {
+    source_labels = ["__meta_kubernetes_pod_label_app"]
+    target_label  = "app"
+  }
+  rule {
+    source_labels = ["__meta_kubernetes_pod_name"]
+    target_label  = "pod"
+  }
+  rule {
+    source_labels = ["__meta_kubernetes_pod_container_name"]
+    target_label  = "container"
+  }
+}
+
+loki.source.kubernetes "demo" {
+  targets    = discovery.relabel.logs.output
+  forward_to = [loki.write.local.receiver]
+}
+
+loki.write "local" {
+  endpoint {
+    url = "http://loki:3100/loki/api/v1/push"
+  }
+}
+
+discovery.relabel "metrics" {
+  targets = discovery.relabel.logs.output
+
+  rule {
+    source_labels = [
+      "__meta_kubernetes_pod_annotation_prometheus_io_scrape",
+      "__meta_kubernetes_pod_container_port_name",
+    ]
+    regex  = "true;http"
+    action = "keep"
+  }
+}
+
+prometheus.scrape "spring" {
+  targets         = discovery.relabel.metrics.output
+  metrics_path    = "/actuator/prometheus"
+  job_name        = "spring-demo"
+  scrape_interval = "15s"
+  forward_to      = [prometheus.remote_write.local.receiver]
+}
+
+prometheus.scrape "kubernetes_state" {
+  targets         = [{"__address__" = "kube-state-metrics:8080"}]
+  job_name        = "kube-state-metrics"
+  scrape_interval = "15s"
+  forward_to      = [prometheus.remote_write.local.receiver]
+}
+
+prometheus.remote_write "local" {
+  endpoint {
+    url = "http://prometheus-server/api/v1/write"
+  }
+}
+
+otelcol.receiver.otlp "spring" {
+  http {
+    endpoint = "0.0.0.0:4318"
+  }
+  output {
+    traces = [otelcol.processor.batch.traces.input]
+  }
+}
+
+otelcol.processor.batch "traces" {
+  output {
+    traces = [otelcol.exporter.otlphttp.tempo.input]
+  }
+}
+
+otelcol.exporter.otlphttp "tempo" {
+  client {
+    endpoint = "http://tempo:4318"
+  }
+}

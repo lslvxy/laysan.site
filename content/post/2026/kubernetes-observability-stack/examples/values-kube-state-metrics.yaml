@@ -1,0 +1,9 @@
+fullnameOverride: kube-state-metrics
+replicas: 1
+namespaces: telemetry-demo
+rbac:
+  useClusterRole: false
+collectors:
+  - deployments
+  - pods
+  - replicasets

@@ -1,0 +1,45 @@
+fullnameOverride: grafana
+replicas: 1
+persistence:
+  enabled: false
+service:
+  type: ClusterIP
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+      - name: Prometheus
+        type: prometheus
+        uid: prometheus
+        access: proxy
+        url: http://prometheus-server
+        isDefault: true
+      - name: Loki
+        type: loki
+        uid: loki
+        access: proxy
+        url: http://loki:3100
+        jsonData:
+          derivedFields:
+            - name: TraceID
+              datasourceUid: tempo
+              matcherRegex: 'trace_id=([0-9a-f]{32})\b'
+              url: '$${__value.raw}'
+              urlDisplayLabel: Open trace in Tempo
+      - name: Tempo
+        type: tempo
+        uid: tempo
+        access: proxy
+        url: http://tempo:3200
+        jsonData:
+          tracesToLogsV2:
+            datasourceUid: loki
+            spanStartTimeShift: '-1m'
+            spanEndTimeShift: '1m'
+            filterByTraceID: false
+            filterBySpanID: false
+            customQuery: true
+            query: '{namespace="telemetry-demo", app="spring-demo"} |= "trace_id=$${__span.traceId}"'
+rbac:
+  create: false
+automountServiceAccountToken: false

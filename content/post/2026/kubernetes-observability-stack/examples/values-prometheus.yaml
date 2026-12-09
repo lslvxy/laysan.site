@@ -1,0 +1,26 @@
+fullnameOverride: prometheus
+server:
+  persistentVolume:
+    enabled: false
+  retention: 24h
+  strategy:
+    type: Recreate
+  extraArgs:
+    web.enable-remote-write-receiver: null
+alertmanager: { enabled: false }
+kube-state-metrics: { enabled: false }
+prometheus-node-exporter: { enabled: false }
+prometheus-pushgateway: { enabled: false }
+scrapeConfigs:
+  prometheus: { enabled: false }
+  kubernetes-api-servers: { enabled: false }
+  kubernetes-nodes: { enabled: false }
+  kubernetes-nodes-cadvisor: { enabled: false }
+  kubernetes-service-endpoints: { enabled: false }
+  kubernetes-service-endpoints-slow: { enabled: false }
+  prometheus-pushgateway: { enabled: false }
+  kubernetes-services: { enabled: false }
+  kubernetes-pods: { enabled: false }
+  kubernetes-pods-slow: { enabled: false }
+rbac:
+  create: false

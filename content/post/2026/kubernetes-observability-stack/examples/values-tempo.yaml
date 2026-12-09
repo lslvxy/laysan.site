@@ -1,0 +1,26 @@
+fullnameOverride: tempo
+replicas: 1
+tempo:
+  retention: 48h
+  storage:
+    trace:
+      backend: local
+      local:
+        path: /var/tempo/traces
+      wal:
+        path: /var/tempo/wal
+  receivers:
+    otlp:
+      protocols:
+        http:
+          endpoint: 0.0.0.0:4318
+  metricsGenerator:
+    enabled: false
+  extraVolumeMounts:
+    - name: tempo-data
+      mountPath: /var/tempo
+persistence:
+  enabled: false
+extraVolumes:
+  - name: tempo-data
+    emptyDir: {}

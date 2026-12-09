@@ -1,0 +1,15 @@
+fullnameOverride: alloy
+controller:
+  type: deployment
+  replicas: 1
+alloy:
+  extraPorts:
+    - name: otlp-http
+      port: 4318
+      targetPort: 4318
+      protocol: TCP
+rbac:
+  create: false
+serviceAccount:
+  create: true
+  name: alloy
