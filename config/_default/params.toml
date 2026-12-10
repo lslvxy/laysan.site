@@ -68,7 +68,7 @@ enabled = true
 ## Comments
 [comments]
 enabled = true
-provider = "utterances"
+provider = "giscus"
 
 [comments.disqusjs]
 shortname = ""
@@ -76,11 +76,6 @@ apiUrl = ""
 apiKey = ""
 admin = ""
 adminLabel = ""
-
-[comments.utterances]
-repo = "lslvxy/laysan.site"
-issueTerm = "pathname"
-label = ""
 
 [comments.remark42]
 host = ""
@@ -119,15 +114,19 @@ serverName = "cactus.chat"
 siteName = ""
 
 [comments.giscus]
-repo = ""
-repoID = ""
-category = ""
-categoryID = ""
-mapping = ""
-lightTheme = ""
-darkTheme = ""
+repo = "lslvxy/laysan.site"
+repoID = "R_kgDOHWVFvA"
+category = "Announcements"
+categoryID = "DIC_kwDOHWVFvM4DNHLQ"
+mapping = "pathname"
+lightTheme = "light"
+darkTheme = "dark_dimmed"
 reactionsEnabled = 1
 emitMetadata = 0
+inputPosition = "top"
+lang = "en"
+strict = 0
+loading = "lazy"
 
 [comments.gitalk]
 owner = ""

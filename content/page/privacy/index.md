@@ -20,6 +20,6 @@ Laysan 维护这个个人博客。你可以直接阅读文章，无需注册本�
 
 ## 评论和邮件
 
-开启评论的文章使用 Utterances 加载对应的 GitHub 讨论。发表评论需要使用 GitHub 帐号，你的用户名和留言会公开显示在文章下方和本站仓库的 Issues 中。请避免在评论中留下电话、住址等私人信息。[本站的公开评论记录](https://github.com/lslvxy/laysan.site/issues) · [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+开启评论的文章使用 Giscus 加载对应的 GitHub Discussions。发表评论需要使用 GitHub 帐号，你的用户名和留言会公开显示在文章下方和本站仓库的 Discussions 中。请避免在评论中留下电话、住址等私人信息。[本站的公开评论记录](https://github.com/lslvxy/laysan.site/discussions) · [Utterances 历史评论](https://github.com/lslvxy/laysan.site/issues/1) · [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 如需私下反馈或提出隐私请求，请发邮件给站长。站长会使用你的来信地址和邮件内容处理该请求。涉及公开评论时，请附上评论链接，以便定位。[联系 Laysan](mailto:lslvxy@gmail.com)
