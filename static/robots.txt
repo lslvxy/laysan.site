@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# HTML articles link to their Markdown alternate in the page head.
+Allow: /*/index.md$
+
+Sitemap: https://laysan.site/sitemap.xml

@@ -16,3 +16,10 @@ disqusShortname = "hugo-theme-stack"
 
 [pagination]
 pagerSize = 5
+
+[[cascade]]
+outputs = ["html", "markdown"]
+
+[cascade.target]
+kind = "page"
+path = "/post/**"
