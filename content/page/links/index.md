@@ -5,6 +5,14 @@ links:
     description: GitHub is the world's largest software development platform.
     website: https://github.com
     image: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  - title: Olinl's Blog
+    description: 分享、实践、学习
+    website: https://www.olinl.com/
+    image: https://www.olinl.com/assets/images/avatar.webp
+  - title: 胡涂说
+    description: 记录学习与思考，探索技术与人文思想的交汇。
+    website: https://hutusi.com/
+    image: https://www.hutusi.com/nextImageExportOptimizer/logo-256x256-opt-128.WEBP
 menu:
     main: 
         weight: -50
